@@ -1,0 +1,63 @@
+/* Import Tailwind layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles for KnowledgeMesh */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background-color: #f9fafb; /* Light neutral background */
+  color: #111827; /* Neutral text for readability */
+}
+
+/* App-wide smooth transitions */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Research Hub specific tweaks */
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: #1f2937; /* gray-800 */
+}
+
+/* Links */
+a {
+  color: #2563eb; /* Tailwind blue-600 */
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Cards / Panels */
+.card {
+  @apply bg-white shadow-md rounded-2xl p-4;
+}
+
+/* Scrollbar styling (for dashboards with data lists) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #9ca3af; /* gray-400 */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280; /* gray-500 */
+}
+::-webkit-scrollbar-track {
+  background: #f3f4f6; /* gray-100 */
+}
+
+
+body {
+    font-family: sans-serif;
+    /* ...other custom styles... */
+  }
